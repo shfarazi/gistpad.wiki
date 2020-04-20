@@ -4,7 +4,6 @@
 
 ### For more information, please follow me on [Twitter](https://twitter.com/LostInTangent). 
 
-## Want to contribute to this project?
-### [Fork it and send a pull request](https://github.com/vsls-contrib/gistpad).
+
  
 
